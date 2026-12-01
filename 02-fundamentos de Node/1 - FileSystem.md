@@ -12,7 +12,7 @@ const data = fs.readFileSync('README.md', 'utf-8'); //metodo de fs que ayuda a l
 console.log(data);//muestro en consola el archivo
 ```
 
-#### ejemplo de uso
+#### ejemplo de uso (cambio react por angular)
 ```javascript 
 const fs = require('fs');
 const data = fs.readFileSync('README.md', 'utf-8'); //leo

@@ -2,10 +2,10 @@
 - Axios es una librería de JavaScript que permite realizar peticiones HTTP para comunicarse con servidores y consumir APIs.
 
 ## Como instalar
-- npm install axios            --> instala axios como dependencia
-- import axios from 'axios';   --> importo axios en el archivo que quiero usar
-- usamos con un ejemplo de uso PeticionGet:
+1.- npm install axios            --> instala axios como dependencia
+2.- import axios from 'axios';   --> importo axios en el archivo que quiero usar
 
+## Ejemplo de uso Peticion Get:
 ``` javascript
 const obtenerPokemon = async () => {
 

@@ -1,8 +1,7 @@
-## INDICE
+## INDICE GENERAL DE ANOTACIONES
 
 00-javascript
 - conceptos  
-
 
 01-fundamentos 
 - conceptos  : como iniciar un proyecto en node, definiciones varias. 

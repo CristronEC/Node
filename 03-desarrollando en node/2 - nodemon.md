@@ -1,8 +1,8 @@
-#### Nodemon
+# Nodemon
 - sirve para reiniciar automáticamente tu aplicación de Node.js cada vez que guardas un cambio en el código.
 - NO usar nodemon en produccion. 
 
-##### Pasos de instalacion
+## Pasos de instalacion
 | Accion | Comando |
 |--------|--------|
 | Hacerlo con npm init -y |`Tener ya instalado el package.json`|
